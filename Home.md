@@ -1,24 +1,49 @@
-# projectLSA Wiki
+# Welcome to the projectLSA Wiki
 
-**projectLSA** is a comprehensive R Shiny application for integrated Latent Structure Analysis (LSA). It provides an interactive graphical user interface for performing multiple latent variable modeling techniques without writing code.
+<img src="https://raw.githubusercontent.com/hdmeasure/projectLSA/master/man/figures/logoProjectLSA.png" align="right" width="140" />
 
-Published in: Djidu, H., Retnawati, H., Hadi, S., & Haryanto. (2026). projectLSA: A Shiny Application for Integrated Latent Structure Analysis. Applied Psychological Measurement. [DOI: 10.1177/01466216261446305](https://doi.org/10.1177/01466216261446305)
+[![CRAN status](https://www.r-pkg.org/badges/version/projectLSA)](https://CRAN.R-project.org/package=projectLSA)
+[![Downloads](https://cranlogs.r-pkg.org/badges/projectLSA)](https://cranlogs.r-pkg.org/badges/projectLSA)
+[![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+**projectLSA** is a comprehensive R Shiny application designed for integrated **Latent Structure Analysis (LSA)**. It provides an intuitive graphical user interface (GUI) for researchers, educators, and psychometricians to perform complex latent variable modeling without writing a single line of code.
+
+🌐 **Try it Live:** [https://measure.shinyapps.io/ProjectLSA/](https://measure.shinyapps.io/ProjectLSA/)
 
 ---
 
-## Installation
+## 📖 Wiki Directory
 
-### From CRAN (Stable)
+Navigate through our comprehensive guides to get the most out of projectLSA:
+
+### 🚀 Getting Started
+* [[Getting Started]] — Installation, first launch, and basic workflow
+* [[FAQ]] — Frequently Asked Questions
+
+### 🔬 Analytical Modules
+* [[LPA Module]] — Latent Profile Analysis (continuous indicators)
+* [[LCA Module]] — Latent Class Analysis (categorical indicators)
+* [[IRT Module]] — Item Response Theory (dichotomous/polytomous items)
+* [[EFA Module]] — Exploratory Factor Analysis
+* [[CFA-SEM Module]] — Confirmatory Factor Analysis & Structural Equation Modeling
+
+---
+
+## ⚡ Quick Installation
+
+### Stable Version (CRAN)
 ```r
 install.packages("projectLSA")
 ```
 
-### From GitHub (Development)
+### Development Version (GitHub)
 ```r
+# install.packages("remotes")
 remotes::install_github("hdmeasure/projectLSA")
 ```
 
-### Launch the Application
+### Launch App
 ```r
 library(projectLSA)
 run_projectLSA()
@@ -26,69 +51,43 @@ run_projectLSA()
 
 ---
 
-## Analytical Modules
+## 🏗️ System Architecture
 
-| Module | Method | Data Type | Key Features |
-|--------|--------|-----------|--------------|
-| **LPA** | Latent Profile Analysis | Continuous | Mixture modeling, profile plots, model comparison |
-| **LCA** | Latent Class Analysis | Categorical | Standard & multilevel LCA, class probability plots |
-| **IRT** | Item Response Theory | Dichotomous/Polytomous | Rasch, 2PL, 3PL, GRM, GPCM, ICC/IIC plots |
-| **EFA** | Exploratory Factor Analysis | Continuous | KMO, Bartlett, parallel analysis, rotation methods |
-| **CFA/SEM** | Confirmatory Factor Analysis | Continuous | Model editor, path diagrams, fit indices, reports |
-
----
-
-## System Architecture
+Our application integrates five major analytical methods under a single, unified interface:
 
 ```
-+-------------------------------------------------+
-|   Web-Based GUI (R Shiny Framework)             |
-+-------------------------------------------------+
-|   Data Input Module (CSV, Excel, SPSS, Stata)   |
-+-----+-----+-----+-----+-------------------------+
-| LPA | LCA | IRT | EFA |      CFA/SEM            |
-+-----+-----+-----+-----+-------------------------+
-|   Model Comparison Framework                    |
-+-------------------------------------------------+
-|   Interactive Visualization (plotly, ggiraph)   |
-+-------------------------------------------------+
-|   Automated Reporting (HTML Export)             |
-+-------------------------------------------------+
+┌─────────────────────────────────────────────────┐
+│   Web-Based GUI (R Shiny Framework)             │
+├─────────────────────────────────────────────────┤
+│   Data Input Module (CSV, Excel, SPSS, Stata)   │
+├─────┬─────┬─────┬─────┬────────────────────────┤
+│ LPA │ LCA │ IRT │ EFA │      CFA/SEM           │
+├─────┴─────┴─────┴─────┴────────────────────────┤
+│   Standardized Model Comparison Framework       │
+├─────────────────────────────────────────────────┤
+│   Interactive Visualization (plotly, ggiraph)   │
+├─────────────────────────────────────────────────┤
+│   Automated Reporting System (HTML Export)      │
+└─────────────────────────────────────────────────┘
 ```
 
 ---
 
-## Live Demo
+## 🎥 Video Tutorial
 
-Try projectLSA online without installation:
--> https://measure.shinyapps.io/ProjectLSA/
-
----
-
-## Video Tutorial
+New to projectLSA? Watch our introductory walkthrough:
 
 [![projectLSA Tutorial](https://img.youtube.com/vi/Rqj_ZPSXVaA/maxresdefault.jpg)](https://www.youtube.com/watch?v=Rqj_ZPSXVaA)
 
 ---
 
-## Wiki Pages
+## 📝 How to Cite
 
-- [[Getting Started]] - Installation and first analysis
-- [[LPA Module]] - Latent Profile Analysis guide
-- [[LCA Module]] - Latent Class Analysis guide
-- [[IRT Module]] - Item Response Theory guide
-- [[EFA Module]] - Exploratory Factor Analysis guide
-- [[CFA-SEM Module]] - CFA and SEM guide
-- [[FAQ]] - Frequently asked questions
+If you use projectLSA in your research or publications, please cite our peer-reviewed journal article:
 
----
+> Djidu, H., Retnawati, H., Hadi, S., & Haryanto. (2026). projectLSA: A Shiny Application for Integrated Latent Structure Analysis. *Applied Psychological Measurement*. [https://doi.org/10.1177/01466216261446305](https://doi.org/10.1177/01466216261446305)
 
-## Citation
-
-If you use projectLSA in your research, please cite:
-
-> Djidu, H., Retnawati, H., Hadi, S., & Haryanto. (2026). projectLSA: A Shiny Application for Integrated Latent Structure Analysis. Applied Psychological Measurement. https://doi.org/10.1177/01466216261446305
-
+**BibTeX:**
 ```bibtex
 @article{Djidu2026projectLSA,
   title   = {projectLSA: A Shiny Application for Integrated Latent Structure Analysis},
@@ -101,12 +100,9 @@ If you use projectLSA in your research, please cite:
 
 ---
 
-## Support
+## 🤝 Support & Contribution
 
-- Bug Reports: [GitHub Issues](https://github.com/hdmeasure/projectLSA/issues)
-- Contact: hasandjidu@gmail.com
-- Support Development: [Saweria](https://saweria.co/hasandjidu)
+- **Found a bug?** Open an issue on our [GitHub Issues](https://github.com/hdmeasure/projectLSA/issues) page.
+- **Want to contribute?** We welcome pull requests!
 
----
-
-(c) 2026 Hasan Djidu, Heri Retnawati, Samsul Hadi, Haryanto. MIT License.
+*Copyright © 2026 Hasan Djidu, Heri Retnawati, Samsul Hadi, Haryanto.*
