@@ -175,7 +175,6 @@ The system maintains a **complete history** of all fitted models:
 | `lavaan` | SEM estimation engine |
 | `semPlot` | Path diagram generation |
 | `semptools` | Path diagram customization |
-| `semTools` | Advanced diagnostics (HTMT, etc.) |
 | `flextable` | APA-formatted tables |
 | `rmarkdown` | HTML report generation |
 
